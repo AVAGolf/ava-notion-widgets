@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T09:24:27.442Z",
+  "generatedAt": "2026-11-30T10:53:28.265Z",
   "weeks": [
     {
       "start": "2026-10-12",
@@ -31,7 +31,7 @@
     },
     {
       "start": "2026-11-30",
-      "merged": 3
+      "merged": 4
     }
   ],
   "streakDays": 91,
