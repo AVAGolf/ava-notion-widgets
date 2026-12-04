@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T22:20:21.799Z",
+  "generatedAt": "2026-12-04T07:02:04.113Z",
   "weeks": [
     {
       "start": "2026-10-12",
@@ -36,6 +36,6 @@
   ],
   "streakDays": 80,
   "prodReleases30d": 19,
-  "codeLines": 279999,
-  "stageAheadLines": 0
+  "codeLines": 280886,
+  "stageAheadLines": 841
 }
